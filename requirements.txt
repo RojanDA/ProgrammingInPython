@@ -1,0 +1,2 @@
+notebook>=7.6
+ipykernel>=7.4
