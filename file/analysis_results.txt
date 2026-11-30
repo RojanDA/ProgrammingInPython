@@ -1,0 +1,12 @@
+Book Analysis Result
+==================================================
+
+Total free books: 1
+Average rating(free): 4.50
+
+Total paid books: 4
+Average rating(free): 11.37
+Average rating(free): 4.38
+
+Top rated free books:
+   - Berry Tales: 4.5 stars
