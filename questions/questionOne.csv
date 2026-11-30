@@ -1,0 +1,49 @@
+book_id,title,author,genre,price,currency,total_reviews,avg_rating,stock,published_year
+B001,The Ember Crown,Aria Voss,Fantasy,12.99,USD,184300,4.6,42,2018
+B002,Shadows of Eldoria,Kian Marsh,Fantasy,0.0,USD,920500,4.5,60,2020
+B003,The Last Griffin,Nora Hale,Fantasy,9.99,USD,41200,4.2,15,2016
+B004,Crown of Ashes,Dax Renn,Fantasy,24.99,USD,7800,3.9,8,2022
+B005,"""Whispering Woods""",Lila Fenn,Fantasy,0.0,USD,1250000,4.7,95,2014
+B006,The Dragon's Oath,Rohan Iyer,Fantasy,19.99,USD,56300,4.4,24,2019
+B007,Mistborn Harbor,Elin Cross,Fantasy,7.5,USD,605000,4.3,37,2012
+B008,A Song of Stones,Mira Sol,Fantasy,22.5,USD,4300,3.6,5,2023
+B009,The Silent Ledger,Jonas Pike,Mystery,0.0,USD,674000,4.4,51,2017
+B010,A Study in Glass,Clara Wynn,Mystery,15.0,USD,23500,4.1,18,2021
+B011,Midnight at Dover,Ian Quill,Mystery,9.99,USD,12800,3.8,9,2015
+B012,The Vanishing Act,Priya Nair,Mystery,19.99,USD,8900,4.0,12,2020
+B013,"""Echoes in the Fog""",Tomas Reed,Mystery,0.0,USD,318000,4.6,71,2013
+B014,The Locked Attic,Hana Mori,Mystery,12.99,USD,147000,4.2,33,2022
+B015,Death by Tea,Oliver Finch,Mystery,4.99,USD,2100000,4.5,88,2011
+B016,The Final Witness,Sonia Vale,Mystery,29.99,USD,1500,3.5,3,2024
+B017,Quantum Garden,Ada Lin,Science,22.5,USD,45600,4.3,20,2020
+B018,The Physics of Rain,Neil Dorn,Science,0.0,USD,890000,4.1,46,2016
+B019,Beyond the Helix,Maya Chen,Science,12.99,USD,30100,4.0,14,2019
+B020,A Brief History of Stars,Omar Aziz,Science,19.99,USD,765000,4.7,58,2015
+B021,The Quantum Paradox,Lena Ortiz,Science,9.99,USD,5200,3.7,6,2023
+B022,Molecules of Life,Ravi Menon,Science,24.99,USD,18400,4.2,17,2018
+B023,The Observable Universe,Tess Rowan,Science,0.0,USD,145000,4.4,39,2021
+B024,Code of the Cosmos,Felix Grant,Science,15.0,USD,2300,3.9,4,2024
+B025,"""Letters to Autumn""",Zoey Park,Romance,4.99,USD,1450000,4.6,110,2014
+B026,The Wedding Clause,Bianca Rossi,Romance,9.99,USD,320000,4.2,64,2018
+B027,Summer in Verona,Elio Romano,Romance,0.0,USD,56000,3.8,22,2020
+B028,A Winter Promise,Hana Kim,Romance,12.99,USD,21000,4.1,19,2019
+B029,The Last Dance,Marcus Bell,Romance,19.99,USD,7800,3.6,7,2022
+B030,Hearts in Bloom,Lily Adams,Romance,0.0,USD,980000,4.5,83,2012
+B031,The Runaway Heir,Sana Iqbal,Fantasy,22.5,USD,4300,3.9,5,2023
+B032,Meet Me at Midnight,Grace Cole,Romance,7.5,USD,64000,4.0,27,2021
+B033,"""Atomic Focus""",Dev Shah,Self-Help,15.0,USD,1250000,4.4,120,2019
+B034,The 5 AM Habit,Claire Boone,Self-Help,9.99,USD,89000,4.0,55,2020
+B035,Quiet Power,Amina Yusuf,Self-Help,0.0,USD,430000,4.3,78,2017
+B036,"Think Better, Live Better",Jonah Wells,Self-Help,19.99,USD,15600,3.7,23,2021
+B037,The Discipline Code,Rina Kapoor,Self-Help,12.99,USD,275000,4.5,60,2018
+B038,"Small Steps, Big Change",Paul Mercer,Self-Help,0.0,USD,68000,4.1,41,2022
+B039,The Glass Kingdom,Elena Petrova,Fantasy,24.99,USD,9200,3.8,10,2023
+B040,The Focused Life,Sam Okafor,Self-Help,4.99,USD,540000,4.2,72,2015
+B041,The Lean Startup Lab,Eric Nolan,Business,22.5,USD,340000,4.3,48,2016
+B042,Money Made Simple,Tara Singh,Business,9.99,USD,125000,4.0,35,2020
+B043,The Founder's Playbook,Ben Carter,Business,0.0,USD,72000,4.1,29,2019
+B044,Negotiate Like a Pro,Alice Monroe,Business,29.99,USD,6300,3.6,6,2021
+B045,The Sales Engine,Diego Cruz,Business,15.0,USD,41000,4.2,26,2017
+B046,"""Start Small, Scale Fast""",Nina Patel,Business,0.0,USD,510000,4.5,67,2018
+B047,The Missing Heiress,Henry Fox,Mystery,19.99,USD,3800,3.5,4,2024
+B048,Investing 101,Mei Wong,Business,12.99,USD,189000,4.4,52,2013
