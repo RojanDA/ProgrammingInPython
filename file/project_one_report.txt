@@ -1,0 +1,58 @@
+ PAGETURN BOOKSTORE - CATALOGUE REPORT
+==================================================
+CATALOGUE OVERVIEW
+Total Titles: 48
+Total Copies: 1838
+Inventory Value: $14501.54
+Average Price: $11.93
+Average Rating: 4.14
+
+PRICE SEGMENTS
+Free: 12
+Budget: 11
+Standard: 16
+Premium: 9
+
+RATING QUALITY
+
+FREE BOOKS
+Count: 12
+Average Rating: 4.33
+
+PAID BOOKS
+Count: 36
+Average Rating: 4.08
+
+GENRE BREAKDOWN
+Fantasy: 10 books (20.83%)
+Mystery: 9 books (18.75%)
+Science: 8 books (16.67%)
+Romance: 7 books (14.58%)
+Self-Help: 7 books (14.58%)
+Business: 7 books (14.58%)
+
+ REVIEWS BY POPULARITY
+0 - 10,000: 11 books
+10,000 - 100,000: 15 books
+100,000 - 500,000: 10 books
+500,000 - 1,000,000: 8 books
+1,000,000+: 4 books
+
+TOP 5 PAID BOOKS BY RATING
+Title | Rating | Price
+A Brief History of Stars | 4.70 | $19.99
+The Ember Crown | 4.60 | $12.99
+Letters to Autumn | 4.60 | $4.99
+Death by Tea | 4.50 | $4.99
+The Discipline Code | 4.50 | $12.99
+
+TOP 3 FREE BOOKS BY RATING
+Title | Rating | Price
+Whispering Woods | 4.70 | $0.00
+Echoes in the Fog | 4.60 | $0.00
+Shadows of Eldoria | 4.50 | $0.00
+
+KEY INSIGHTS
+Free books have a higher average rating (4.33) than paid books (4.08).
+The most common genre is Fantasy with 10 books, making up 20.83% of the catalogue.
+There are 2 free Fantasy books, indicating a strong interest in the Fantasy genre among free offerings.
