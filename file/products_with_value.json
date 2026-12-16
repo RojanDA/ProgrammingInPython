@@ -1,0 +1,20 @@
+[
+  {
+    "name":"Laptop",
+    "price":1200,
+    "stock":15,
+    "total_value":18000
+  },
+  {
+    "name":"Mouse",
+    "price":25,
+    "stock":50,
+    "total_value":1250
+  },
+  {
+    "name":"Keyboard",
+    "price":75,
+    "stock":30,
+    "total_value":2250
+  }
+]
